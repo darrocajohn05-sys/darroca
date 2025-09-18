@@ -48,19 +48,4 @@ Public Class Form1
         Label3.Text = radio
     End Sub
 
-    Private Sub Button1_Click(sender As Object, e As EventArgs)
-        ComboBox1.Text = ""
-        CheckBox1.Checked = False
-        CheckBox2.Checked = False
-        CheckBox3.Checked = False
-        RadioButton1.Checked = False
-        RadioButton2.Checked = False
-        Label1.Text = ""
-        Label2.Text = ""
-        Label3.Text = ""
-
-
-    End Sub
-
-
 End Class
